@@ -1,0 +1,112 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --yompaa-canvas: #ffffff;
+  --yompaa-surface: #ffffff;
+  --yompaa-surface-muted: #f3f5f8;
+  --yompaa-border: #d7dde6;
+  --yompaa-border-subtle: #e6ebf1;
+  --yompaa-text: #101820;
+  --yompaa-text-muted: #606878;
+  --yompaa-action: #0047ff;
+  --yompaa-action-hover: #0038cc;
+  --yompaa-on-action: #ffffff;
+  --yompaa-link: #0047ff;
+  --yompaa-danger: #b42318;
+  --yompaa-danger-surface: #fef3f2;
+  --yompaa-danger-border: #f5c2be;
+
+  /* Electric Pop brand tokens (DESIGN_SYSTEM §2.1) */
+  --yompaa-brand-lime: #bbf500;
+  --yompaa-brand-blue: #0047ff;
+  --yompaa-brand-orange: #ff7800;
+  --yompaa-brand-brown: #925b38;
+
+  /* Category soft tint surfaces (light) */
+  --yompaa-tint-blue: #edf2ff;
+  --yompaa-tint-orange: #fff4ea;
+  --yompaa-tint-lime: #f4fce0;
+  --yompaa-tint-brown: #f6efe9;
+
+  --yompaa-focus-ring: #0047ff;
+}
+
+.dark {
+  color-scheme: dark;
+  --yompaa-canvas: #12161c;
+  --yompaa-surface: #1b2430;
+  --yompaa-surface-muted: #222d3b;
+  --yompaa-border: #324052;
+  --yompaa-border-subtle: #273444;
+  --yompaa-text: #e7ecf4;
+  --yompaa-text-muted: #aab4c2;
+  --yompaa-action: #bbf500;
+  --yompaa-action-hover: #a7dc00;
+  --yompaa-on-action: #101820;
+  --yompaa-link: #8ea7ff;
+  --yompaa-danger: #ffb4ab;
+  --yompaa-danger-surface: #361d1c;
+  --yompaa-danger-border: #7a3430;
+
+  /* Category soft tint surfaces (dark) */
+  --yompaa-tint-blue: #1c273b;
+  --yompaa-tint-orange: #2e241b;
+  --yompaa-tint-lime: #222c1b;
+  --yompaa-tint-brown: #2b231e;
+
+  --yompaa-focus-ring: #bbf500;
+}
+
+html {
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "SF Pro Text",
+    "Sukhumvit Set",
+    "Thonburi",
+    "Leelawadee UI",
+    "Segoe UI",
+    Tahoma,
+    sans-serif;
+  background-color: var(--yompaa-canvas);
+  color: var(--yompaa-text);
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--yompaa-canvas);
+  color: var(--yompaa-text);
+  line-height: 1.55;
+  overflow-x: clip;
+}
+
+.dark body {
+  letter-spacing: 0.01em;
+}
+
+:where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--yompaa-focus-ring);
+  outline-offset: 2px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

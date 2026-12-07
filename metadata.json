@@ -1,0 +1,6 @@
+{
+  "name": "Yompaa",
+  "description": "Personal daily planner with optional friend participation in selected existing activities (P0 local foundation).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
